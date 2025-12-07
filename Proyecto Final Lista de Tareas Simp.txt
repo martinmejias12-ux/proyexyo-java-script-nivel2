@@ -1,0 +1,49 @@
+Proyecto Final: Lista de Tareas Simple
+
+Objetivo: Desarrollar una aplicación web sencilla para gestionar una lista de tareas, que permita añadir, completar y eliminar tareas. Esta aplicación pondrá a prueba tus habilidades en manipulación del DOM, manejo de eventos y almacenamiento local.
+
+Funcionalidades: 
+
+Agregar Tareas:
+// TODO 1. Un campo de texto para escribir el nombre de la tarea y un botón para añadirla a la lista. (LISTO) 
+// TODO Las tareas se deben mostrar debajo en forma de lista. (LISTO)
+
+//TODO 2. Completar Tareas:
+//TODO Cada tarea debe tener un checkbox. Al marcarlo, la tarea debe mostrarse como completada. Ejemplo: el texto tachado. (LISTO)
+
+//TODO 3. Eliminar Tareas:
+//TODO Cada tarea debe incluir un botón de "Eliminar" que, al ser clickeado, quite la tarea de la lista. (LISTO)
+
+//TODO 4. Persistencia:
+//TODO Las tareas deben guardarse en localStorage para que no se pierdan al recargar la página. (LISTO)
+ 
+
+Requisitos técnicos: 
+
+JavaScript:
+//TODO 1. Utiliza funciones flecha para manejar eventos y lógica de aplicación. (LISTO)
+
+//TODO 2. Implementa la lógica de la aplicación dentro de una IIFE para evitar contaminar el ámbito global. (LISTO)
+
+//TODO 3. Usa localStorage para guardar y recuperar las tareas.(LISTO)
+
+
+HTML/CSS
+//TODO 1. Crea una interfaz clara y simple con HTML.(LISTO)
+
+//TODO 2. Usa CSS para dar estilo básico a la lista y los botones.(LISTO) 
+ 
+
+Entrega: 
+
+Sube los archivos de tu proyecto (HTML, CSS, JavaScript) en un único archivo .zip o .rar
+El proyecto debe funcionar al abrir el archivo HTML.
+El nombre del archivo comprimido debe ser NOMBRE_APELLIDO.zip o NOMBRE_APELLIDO.rar
+Enviar un correo electrónico del profesor asignado notificando la culminación del proyecto.
+Los proyectos que no cumplan con las indicaciones de entrega serán penalizados.
+ 
+
+Información adicional: 
+
+Cuenta con 3 intentos.
+Sin limite de tiempo en cada intento.
